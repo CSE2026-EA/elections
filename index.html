@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élections CSE 2026 - École Alsacienne</title>
+    <style>
+        /* Variables de couleurs - Thème sobre et institutionnel (Bleu marine et touches claires) */
+        :root {
+            --primary-color: #1a365d; /* Bleu marine classique */
+            --secondary-color: #2b6cb0;
+            --accent-color: #e2e8f0;
+            --text-color: #2d3748;
+            --bg-color: #f7fafc;
+            --white: #ffffff;
+        }
+
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Hero Section */
+        #hero {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            text-align: center;
+            padding: 6rem 2rem;
+        }
+
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        #hero p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--primary-color);
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background-color: var(--accent-color);
+        }
+
+        /* Sections communes */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            margin: 0.5rem auto 0;
+        }
+
+        /* Grilles pour les valeurs et le programme */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* Section Candidats */
+        .candidats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .candidat {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .candidat-photo {
+            width: 120px;
+            height: 120px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-color);
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* Simplification pour mobile */
+            }
+            #hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Liste CSE 2026 - EA</div>
+            <ul class="nav-links">
+                <li><a href="#valeurs">Nos Valeurs</a></li>
+                <li><a href="#programme">Notre Programme</a></li>
+                <li><a href="#candidats">L'Équipe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h1>Élections CSE - Avril 2026</h1>
+        <p>Ensemble pour notre quotidien à l'École Alsacienne. Une liste représentative, à votre écoute, pour défendre vos droits et améliorer nos conditions de travail.</p>
+        <a href="#programme" class="btn">Découvrir notre programme</a>
+    </section>
+
+    <section id="valeurs">
+        <h2>Nos Valeurs</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🤝 Écoute & Proximité</h3>
+                <p>Remplacer ce texte par vos valeurs. Nous nous engageons à être présents au quotidien pour remonter vos préoccupations et construire des solutions avec vous.</p>
+            </div>
+            <div class="card">
+                <h3>شف Transparence</h3>
+                <p>Remplacer ce texte par vos valeurs. Nous vous tiendrons informés des débats en séance et de l'utilisation du budget du CSE de manière claire et régulière.</p>
+            </div>
+            <div class="card">
+                <h3>⚖️ Équité</h3>
+                <p>Remplacer ce texte par vos valeurs. Défendre un traitement juste pour l'ensemble des personnels de l'établissement, enseignants comme personnels de la vie scolaire et administratifs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="programme">
+        <h2>Les Grands Axes de Notre Programme</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>1. Conditions de travail</h3>
+                <p>Insérez ici les points de votre programme (ex: aménagement des salles de pause, charge de travail, équilibre vie pro/vie perso...).</p>
+            </div>
+            <div class="card">
+                <h3>2. Œuvres Sociales (ASC)</h3>
+                <p>Insérez ici vos propositions concernant les chèques vacances, les activités culturelles, la billetterie et la fête de fin d'année.</p>
+            </div>
+            <div class="card">
+                <h3>3. Santé et Sécurité</h3>
+                <p>Insérez ici vos engagements (ex: suivi de la qualité de vie au travail, prévention des risques psychosociaux, ergonomie des postes).</p>
+            </div>
+            <div class="card">
+                <h3>4. Environnement</h3>
+                <p>Insérez ici vos projets de transition écologique au sein de l'école (mobilité douce, recyclage, réduction énergétique).</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="candidats">
+        <h2>Vos Candidats</h2>
+        <p style="text-align: center; margin-bottom: 2rem; color: #4a5568;">Des collègues issus de tous les cycles et de tous les services.</p>
+        <div class="candidats-grid">
+            <div class="candidat">
+                <div class="candidat-photo">Photo</div>
+                <h3>Prénom Nom</h3>
+                <p>Fonction / Service</p>
+            </div>
+            
+            <div class="candidat">
+                <div class="candidat-photo">Photo</div>
+                <h3>Prénom Nom</h3>
+                <p>Fonction / Service</p>
+            </div>
+
+            <div class="candidat">
+                <div class="candidat-photo">Photo</div>
+                <h3>Prénom Nom</h3>
+                <p>Fonction / Service</p>
+            </div>
+
+            <div class="candidat">
+                <div class="candidat-photo">Photo</div>
+                <h3>Prénom Nom</h3>
+                <p>Fonction / Service</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Élections du Comité Social et Économique - Avril 2026</strong></p>
+        <p>École Alsacienne | Pensez à voter !</p>
+    </footer>
+
+</body>
+</html>
